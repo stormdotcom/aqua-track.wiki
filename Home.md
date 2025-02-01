@@ -1,4 +1,5 @@
-## **AquaTrack **- Stay Hydrated! Track your daily water intake, set reminders, and build a healthy hydration habit.
+# AquaTrack 
+Stay Hydrated! Track your daily water intake, set reminders, and build a healthy hydration habit.
 
 ### AquaTrack - Your Personal Water Tracker!
 
