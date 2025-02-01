@@ -60,11 +60,7 @@ Permission | Why We Need It?
 ✅ <strong>100% free with no hidden fees</strong></p>
 <p>🚀 <strong>Enjoy AquaTrack and stay hydrated—completely privately!</strong> 💧</p>
 <hr>
-<h3><strong>📌 Next Steps</strong></h3>
-<ol>
-<li>Add this <strong>Privacy Policy</strong> to your <strong>Chrome Web Store listing</strong> under "Privacy Practices."</li>
-<li>If you have a website, publish this Privacy Policy on a dedicated page.</li>
-</ol>
+
 </body></html><!--EndFragment-->
 </body>
 </html>
