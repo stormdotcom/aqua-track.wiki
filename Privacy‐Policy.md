@@ -50,7 +50,7 @@ Permission | Why We Need It?
 <h2><strong>🔹 Changes to This Policy</strong></h2>
 <p>We may update this Privacy Policy from time to time. Any updates will be reflected in the <strong>Chrome Web Store listing</strong>.</p>
 <p>If you have any questions or concerns about your privacy, please contact us at:<br>
-📧 <strong>[Insert Contact Email]</strong></p>
+📧 <strong>ajmaln73@gmail.com</strong></p>
 <hr>
 <h2><strong>🔹 Summary: Your Privacy is 100% Protected</strong></h2>
 <p>✅ <strong>No personal data collected</strong><br>
