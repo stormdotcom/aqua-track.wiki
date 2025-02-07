@@ -1,7 +1,7 @@
 <html><body>
 <p><strong>Effective Date: 07-02-2025</strong></p>
 <hr>
-
+<h1>Privacy Policy for AquaTrack</h1>
 <p>Welcome to <strong>AquaTrack</strong>, a free and privacy-focused Chrome extension designed to help you track your daily water intake and set reminders to stay hydrated. Your privacy is important to us, and we are committed to protecting your data.</p>
 <p>This Privacy Policy explains what information we collect, how it is stored, and how we ensure your privacy while using AquaTrack.</p>
 <hr>
