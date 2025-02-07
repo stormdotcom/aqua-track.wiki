@@ -1,5 +1,4 @@
 <html><body>
-<!--StartFragment--><html><head></head><body><h3><strong>Updated Privacy Policy for AquaTrack</strong></h3>
 <p><strong>Effective Date: 07-02-2025</strong></p>
 <hr>
 
